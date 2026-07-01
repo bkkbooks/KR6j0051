@@ -1,0 +1,90 @@
+canonical_identifier: bkk:krp/KR6j0051/v1
+canonical_location: https://kanripo.org/bkk/KR6j0051/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說祕密三昧大教王經
+  identifiers:
+    alt_id:
+    - T18n0883
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T18/T18n0883.xml
+    old_id: T18n0883
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: 宮
+  label: 宮
+  source_xml_id: wit4
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0051_000.yaml, hash: 'sha256:07c4e180918daab4b363e5daf9a6181fb538dec36e5ccf3985bf92f498d5be81'}
+  - {seq: 1, filename: KR6j0051_001.yaml, hash: 'sha256:ed1b8ea42e05e02135ca36d8e252867ca030b2d7217c7c19a6e58cbd76b45588'}
+  - {seq: 2, filename: KR6j0051_002.yaml, hash: 'sha256:09795156aa3854edaff23692b2d04996749a41d61be62a8d14eb4f28edb77650'}
+  - {seq: 3, filename: KR6j0051_003.yaml, hash: 'sha256:07348e046ab2f84c85d30f41673dc57a0d0f5178eba601c6e9cc2038bb796559'}
+  - {seq: 4, filename: KR6j0051_004.yaml, hash: 'sha256:ef5d588d00e88d128a4f0e3206256ff5a0f67a1d007276f5a97df7e85d270d67'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0051_001.markers.yaml, hash: 'sha256:cba0db3abe2ac1200d7f0a18b7abf2453154ee7187a9b81c82d238f1748637e6'}
+  - {seq: 2, role: markers, filename: assets/KR6j0051_002.markers.yaml, hash: 'sha256:bc6c43fd4c57e7442b23e2d8a3d759e2a94fdaa2b0ee1847fb625d69968fba96'}
+  - {seq: 3, role: markers, filename: assets/KR6j0051_003.markers.yaml, hash: 'sha256:fe3a165a25bfbe4c0c21a097b61288683985916fa30a76ea2ea88d406583c548'}
+  - {seq: 4, role: markers, filename: assets/KR6j0051_004.markers.yaml, hash: 'sha256:4ef0fa5c4653e259c8e807aca1d205d67c8c4d6bdd0489b60a6b589e3b5df4bb'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0051_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 5146
+  label: 佛說秘密三昧大教王經卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0051_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 4838
+  label: 佛說祕密三昧大教王經卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6j0051_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 5957
+  label: 佛說祕密三昧大教王經卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6j0051_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 6004
+  label: 佛說秘密三昧大教王經卷第四
+  type: juan
+  level: 1
+hash: sha256:7694203cc7feeb7b7b068e8762e62a367fe47c9accfbe7034f7a7d73f2f278aa
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

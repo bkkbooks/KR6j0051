@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0051/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說祕密三昧大教王經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T18/T18n0883.xml
+    old_id: T18n0883
+hash: sha256:07c4e180918daab4b363e5daf9a6181fb538dec36e5ccf3985bf92f498d5be81
