@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0051/v1
 canonical_location: https://kanripo.org/bkk/KR6j0051/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說祕密三昧大教王經
   identifiers:
@@ -34,16 +34,16 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0051_000.yaml, hash: 'sha256:07c4e180918daab4b363e5daf9a6181fb538dec36e5ccf3985bf92f498d5be81'}
-  - {seq: 1, filename: KR6j0051_001.yaml, hash: 'sha256:a7c8f24a686c7777b69f415d9a4e19c68fbef87160585411b75fccf9c22fede1'}
-  - {seq: 2, filename: KR6j0051_002.yaml, hash: 'sha256:0aa8f8712c80f980f50c7bbc19199fcbeec6f4d30eb71497701213fdd55452d1'}
-  - {seq: 3, filename: KR6j0051_003.yaml, hash: 'sha256:e1f5da80028a50b81f4c61e2936412979af770eaffe02cf331b3e640f2e00eec'}
-  - {seq: 4, filename: KR6j0051_004.yaml, hash: 'sha256:1d108185cff5783df75d5751edf6d99b1087a5ba643fcd2f4a9588e78b90eaf2'}
+  - {seq: 1, filename: KR6j0051_001.yaml, hash: 'sha256:75058ab0c27247112f5841cca19cff8191b145d3559317f01415f99d88aa6d4f'}
+  - {seq: 2, filename: KR6j0051_002.yaml, hash: 'sha256:f592710554766c769fbd19217140c5f692da847c63de917dec7d65a05aeda965'}
+  - {seq: 3, filename: KR6j0051_003.yaml, hash: 'sha256:d33f3c803c66a99f93482cc1f4a6eddaa1dca0d58acd7730938ecbaeaa1e1f3f'}
+  - {seq: 4, filename: KR6j0051_004.yaml, hash: 'sha256:4518ee1fe7fded0fe0b808e1e6f681745185ed962a814fb0fbe4a63c043fe0f3'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0051_000.markers.yaml, hash: 'sha256:e152db425a1822ed296af5cdeefbcb749fc34eeb1eeb579e097ae5e376e3c082'}
-  - {seq: 1, role: markers, filename: assets/KR6j0051_001.markers.yaml, hash: 'sha256:bb3616bf36210891cf97411a9202da2d5bfab4bec81758db998d820954ed3c6b'}
-  - {seq: 2, role: markers, filename: assets/KR6j0051_002.markers.yaml, hash: 'sha256:1a7f0e7126b9adadf2ddc28a9037d798b2dc3b4b0324b27b3598456990fb3b30'}
-  - {seq: 3, role: markers, filename: assets/KR6j0051_003.markers.yaml, hash: 'sha256:9ad732ede16e4e30a0ca0b24bf18b810e8b75e0ab4cfe74b8c6b409468cf28a5'}
-  - {seq: 4, role: markers, filename: assets/KR6j0051_004.markers.yaml, hash: 'sha256:c6bed5c1d64978519bd608954e319caeb2e7c100c548d1d1e7fc2302cad02057'}
+  - {seq: 1, role: markers, filename: assets/KR6j0051_001.markers.yaml, hash: 'sha256:4e9fb897658d40605341a2a64ae8e7741dd419bdf8943a688cd211c976aae91f'}
+  - {seq: 2, role: markers, filename: assets/KR6j0051_002.markers.yaml, hash: 'sha256:29d456440f7bf8d7999834ea44d8d38bba4fb5a0c2b0f3009c29503937375e10'}
+  - {seq: 3, role: markers, filename: assets/KR6j0051_003.markers.yaml, hash: 'sha256:a11f3eb89ea8b78ff3365b8296cc109bfa84de59e2206e02bf55c37e9f1e76a3'}
+  - {seq: 4, role: markers, filename: assets/KR6j0051_004.markers.yaml, hash: 'sha256:c9fd41684faa8353d406afdbd78d75418653967e78c058412a713a618ac0fa09'}
 table_of_contents:
 - ref:
     seq: 1
@@ -85,4 +85,7 @@ table_of_contents:
   label: 佛說秘密三昧大教王經卷第四
   type: juan
   level: 1
-hash: sha256:b8aa8bec0f63268fa834a44875e0c677973b3cba99e44e2cb83d3c72c1484179
+hash: sha256:7a4bffc767198295c6a2603d105e01834d17ca4d5100411fed376571824f2a97
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
